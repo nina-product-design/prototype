@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Saol Text — Headings */
+@font-face { font-family: "Saol Text"; src: url("https://cdn2.prose.com/build/client/fonts/saol-text-light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+
+/* Simplon Norm — Body */
+@font-face { font-family: "Simplon Norm"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonNorm-Light-WebS.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Simplon Norm"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonNorm-Regular-WebS.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Simplon Norm"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonNorm-Medium-WebS.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Simplon Norm"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonNorm-Bold-WebS.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* Simplon Mono — Labels (ALWAYS UPPERCASE) */
+@font-face { font-family: "Simplon Mono"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonMono-Regular-WebS.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Simplon Mono"; src: url("https://cdn2.prose.com/build/client/fonts/SimplonMono-Medium-WebS.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+body {
+  background-color: #F9F7F2;
+  color: #161716;
+  font-family: "Simplon Norm", sans-serif;
+}
